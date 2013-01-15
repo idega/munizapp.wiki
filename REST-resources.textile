@@ -1,5 +1,5 @@
 |\3. *API* |\2. *Parameters* | *Request* | *Response* |
-| Method | URI (every URI starts with */mobile/munizapp*) | Explanation |Type | Name |
+| Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name | JSON | HTTP code and JSON |
 | POST | /issues | Creates issue | Header | municipalityId |
 |\3. | Header | userId |
 | PUT | /issues/{issueId} | Updates issue | Header | municipalityId |
