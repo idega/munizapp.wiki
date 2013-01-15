@@ -1,8 +1,8 @@
 |\3. *API* |\2. *Parameters* |
 | Method | URI (every URI starts with */municipality*) | Explanation | Type | Name |
 | PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId |
-|\3. Path | issueId |
+|\3. | Path | issueId |
 | POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId |
-|\3. Path | issueId |
+|\3. | Path | issueId |
 | POST | /brands | Creates brand information | - | - |
 | PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId |
