@@ -1,6 +1,6 @@
 |\3. *API* |\2. *Parameters* | *Request* | *Response* |
 | Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name | JSON | HTTP code and JSON |
-| POST | /issues | Creates issue | Header | municipalityId |
+| POST | /issues | Creates issue | Header | municipalityId | {"caption":"Testing distance","description":"Distance","address":"Nida, Lithuania","email":"valdas@idega.com","name":"Valdas","typeId":6,"categoryId":5,"location":{"lat":55.303616,"lon":20.975941,"radius":0.0}} | {"id":55,"municipalityId":2,"caption":"Testing distance","description":"Distance","address":"Nida, Lithuania","email":"valdas@idega.com","name":"Valdas","typeId":6,"categoryId":5,"location":{"lat":55.303616,"lon":20.975941,"radius":0.0}} |
 |\3. | Header | userId |
 | PUT | /issues/{issueId} | Updates issue | Header | municipalityId |
 |\3. | Header | userId |
