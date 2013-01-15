@@ -48,5 +48,3 @@
 |\3. | Header | userId |
 | GET | /brands | Get municipality brands | - | - |
 | GET | /brands/{municipalityId} | Get a specific brand information | Path | municipalityId |
-| POST | /brands | Creates brand information | - | - |
-| PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId |
