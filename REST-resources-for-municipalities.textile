@@ -4,5 +4,7 @@
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId |
 |\3. | Path | issueId |
+| PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId |
+|\3. | Path | issueId |
 | POST | /brands | Creates brand information | - | - |
 | PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId |
