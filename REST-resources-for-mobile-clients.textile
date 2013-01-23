@@ -2,9 +2,6 @@
 | Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name |
 | POST | /issues | Creates issue | Header | municipalityId |
 |\3. | Header | userId |
-| PUT | /issues/{issueId} | Updates issue | Header | municipalityId |
-|\3. | Header | userId |
-|\3. | Path | issueId |
 | DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId |
 |\3. | Header | userId |
 |\3. | Path | issueId |
