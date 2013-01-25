@@ -10,3 +10,10 @@
 |\3. | Path | issueId |
 | POST | /brands | Creates brand information | - | - |
 | PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId |
+| POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId |
+|\3. | Path | issueId |
+|\3. | Query | attachmentType |
+|\3. | Query | thumbnailHeight |
+|\3. | Query | thumbnailWidth |
+|\3. | Query | optimizedHeight |
+|\3. | Query | optimizedWidth |
