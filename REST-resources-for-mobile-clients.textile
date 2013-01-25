@@ -15,7 +15,7 @@
 |\3. | Header | userId |
 |\3. | Query | filter |
 |\3. | Query | latitude |
-|\3. | Query | longitude |
+|\3. | Query | lontatgitude |
 |\3. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
