@@ -11,11 +11,11 @@
 | GET | /issues/{issueId} | Gets single issue | Header | municipalityId |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| GET | /issues?filterParams... | Gets issues by filter (radius, popular, user) | Header | municipalityId |
+| GET | /issues?filterParams... | Gets issues by filter | Header | municipalityId |
 |\3. | Header | userId |
-|\3. | Query | filter |
+|\3. | Query | filter (possible values: radius, popular, user) |
 |\3. | Query | latitude |
-|\3. | Query | lontatgitude |
+|\3. | Query | longitude |
 |\3. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
