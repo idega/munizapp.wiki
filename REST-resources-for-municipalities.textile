@@ -1,6 +1,6 @@
-|\3. *API* |\2. *Parameters* |
-| Method | URI (every URI starts with */municipality*) | Explanation | Type | Name |
-| POST | /issues | Creates issue | Header | municipalityId |
+|\3. *API* |\2. *Parameters* | *JSON* |
+| HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Link to example |
+| POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
 |\3. | Header | userId |
 | PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId |
 |\3. | Path | issueId |
