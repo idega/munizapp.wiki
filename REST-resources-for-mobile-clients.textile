@@ -42,8 +42,8 @@
 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/10_subscribe_to_push_notifications.txt |
 |\3. | Header | userId |
 | GET | /issues/subscribe | Verifies if user is subcribed for the notifications | Header | municipalityId |
-|\3. | Header | userId |
-| GET | /brands | Get municipality brands | - | - |
+|\3. | Header | userId | None required |
+| GET | /brands | Get municipality brands | Header | Accept-Language | None required |
 | GET | /brands/{municipalityId} | Get a specific brand information | Path | municipalityId |
 | GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId |
 |\3. | Header | userId |
