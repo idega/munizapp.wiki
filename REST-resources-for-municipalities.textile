@@ -10,7 +10,7 @@
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/close | Closes issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
 |\3. | Path | issueId |
-| POST | /brands | Creates brand information | - | - |
+| POST | /brands | Creates brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
 | PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId |
 | POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId |
 |\3. | Path | issueId |
