@@ -2,16 +2,16 @@
 | Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name | Link to example |
 | POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
 |\3. | Header | userId |
-| DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId | None |
+| DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| DELETE | /issues/?id=1&id=2&id=3... | Deletes issues by provided IDs | Header | municipalityId | None |
+| DELETE | /issues/?id=1&id=2&id=3... | Deletes issues by provided IDs | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Query | id (supports multiple) |
-| GET | /issues/{issueId} | Gets single issue | Header | municipalityId | None |
+| GET | /issues/{issueId} | Gets single issue | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| GET | /issues?filterParams... | Gets issues by filter | Header | municipalityId | None |
+| GET | /issues?filterParams... | Gets issues by filter | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Query | filter (possible values: radius, popular, user) |
 |\3. | Query | latitude |
@@ -26,14 +26,14 @@
 |\3. | Query | thumbnailWidth |
 |\3. | Query | optimizedHeight |
 |\3. | Query | optimizedWidth |
-| POST | /issues/{issueId}/attach/video | Attaches video to the issue | Header | municipalityId |
+| POST | /issues/{issueId}/attach/video | Attaches video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
 |\3. | Query | thumbnailHeight |
 |\3. | Query | thumbnailWidth |
 |\3. | Query | optimizedHeight |
 |\3. | Query | optimizedWidth |
-| POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId |
+| POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | 
 |\3. | Header | userId |
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId |
