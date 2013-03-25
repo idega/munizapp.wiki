@@ -1,6 +1,6 @@
-|\4. *API* |\2. *Parameters* | *JSON examples*
-| Nr. | Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name |
-| 1 | POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/BRANCH_PLATFORM_5/resources/1_create_issue.txt |
+|\3. *API* |\2. *Parameters* | *JSON examples*
+| Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name |
+| POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/BRANCH_PLATFORM_5/resources/1_create_issue.txt |
 |\3. | Header | userId |
 | DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId |
 |\3. | Header | userId |
