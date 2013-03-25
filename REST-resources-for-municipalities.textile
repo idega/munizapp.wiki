@@ -2,9 +2,9 @@
 | HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Link to example |
 | POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
 |\3. | Header | userId |
-| PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId |
+| PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId | None required |
 |\3. | Path | issueId |
-| POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId |
+| POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
 |\3. | Path | issueId |
 | PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId |
 |\3. | Path | issueId |
