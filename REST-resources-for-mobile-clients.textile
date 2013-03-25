@@ -44,9 +44,8 @@
 | GET | /issues/subscribe | Verifies if user is subcribed for the notifications | Header | municipalityId | None required |
 |\3. | Header | userId |
 | GET | /brands | Get municipality brands | Header | Accept-Language | None required |
-| GET | /brands/{municipalityId} | Get a specific brand information | Header | municipalityId | None required |
-|\3. | Path | municipalityId | None required |
+| GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required |
+|\3. | Path | municipalityId |
 | GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required |
-|\3. | Header | municipalityId |
 |\3. | Header | userId |
 |\3. | Path | issueId |
