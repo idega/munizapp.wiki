@@ -1,4 +1,4 @@
-|\3. *API* |\2. *Parameters* | *JSON* |
+|\3. *RESTful Web Service* |\2. *Parameters* | *JSON* |
 | HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Link to example |
 | POST | /issues | Creates issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
 |\3. | Header | userId |
