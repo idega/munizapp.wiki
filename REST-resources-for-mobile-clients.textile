@@ -33,7 +33,7 @@
 |\3. | Query | thumbnailWidth |
 |\3. | Query | optimizedHeight |
 |\3. | Query | optimizedWidth |
-| POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt
+| POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
 |\3. | Header | userId |
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId |
