@@ -36,7 +36,7 @@
 | POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId |
+| POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
 |\3. | Header | userId |
 |\3. | Path | issueId |
 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | municipalityId |
