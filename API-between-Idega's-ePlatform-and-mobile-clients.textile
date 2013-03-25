@@ -14,6 +14,7 @@
 |\3. | Query | offset |
 |\3. | Query | maxCount |
 | POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+|\3. | Header | userId |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
 |\3. | Query | thumbnailHeight |
@@ -21,6 +22,7 @@
 |\3. | Query | optimizedHeight |
 |\3. | Query | optimizedWidth |
 | POST | /issues/{issueId}/attach/video | Attaches video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+|\3. | Header | userId |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
 |\3. | Query | thumbnailHeight |
