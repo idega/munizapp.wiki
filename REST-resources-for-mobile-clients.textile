@@ -1,5 +1,5 @@
-|\3. *API* |\2. *Parameters* | *JSON example* |
-| Method | URI (every URI starts with */mobile/munizapp*) | Explanation | Type | Name |
+|\3. *API* (every URI starts with */mobile/munizapp*) |\2. *Parameters* | *JSON example* |
+| Method | URI | Explanation | Type | Name |
 | POST | /issues | Creates issue | Header | municipalityId | <pre><code>{"caption":"Serious issue","description":"This is a very serious issue in my municipality","address":"Konstitucijos pr. 12, Vilnius, Lithuania","email":"issue@author.com","name":"Issue Author","typeId":6,"categoryId":5,"location":{"lat":55.303616,"lon":20.975941}}</code></pre> |
 |\3. | Header | userId |
 | DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId |
