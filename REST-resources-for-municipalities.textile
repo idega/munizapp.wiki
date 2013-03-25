@@ -6,7 +6,7 @@
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
 |\3. | Path | issueId |
-| PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId |
+| PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
 |\3. | Path | issueId |
 | POST | /issues/{issueId}/close | Closes issue | Header | municipalityId |
 |\3. | Path | issueId |
