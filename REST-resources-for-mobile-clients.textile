@@ -8,10 +8,10 @@
 | DELETE | /issues/?id=1&id=2&id=3... | Deletes issues by provided IDs | Header | municipalityId | None |
 |\3. | Header | userId |
 |\3. | Query | id (supports multiple) |
-| GET | /issues/{issueId} | Gets single issue | Header | municipalityId |
+| GET | /issues/{issueId} | Gets single issue | Header | municipalityId | None |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| GET | /issues?filterParams... | Gets issues by filter | Header | municipalityId |
+| GET | /issues?filterParams... | Gets issues by filter | Header | municipalityId | None |
 |\3. | Header | userId |
 |\3. | Query | filter (possible values: radius, popular, user) |
 |\3. | Query | latitude |
@@ -19,7 +19,7 @@
 |\3. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
-| POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId |
+| POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
 |\3. | Query | thumbnailHeight |
