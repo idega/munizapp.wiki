@@ -45,7 +45,7 @@
 |\3. | Header | userId |
 | GET | /brands | Get municipality brands | Header | Accept-Language | None required |
 | GET | /brands/{municipalityId} | Get a specific brand information | Header | municipalityId | None required |
-|\3. Path | municipalityId | None required |
-| GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId |
+|\3. | Path | municipalityId | None required |
+| GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Path | issueId |
