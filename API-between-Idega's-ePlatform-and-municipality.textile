@@ -17,19 +17,19 @@
 |\3. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
-| DELETE | /issues/{issueId} | Deletes single issue | Header | municipalityId | None required |
+| DELETE | /issues/{issueId} | Delete single issue | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Path | issueId |
-| DELETE | /issues/?id=1&id=2&id=3... | Deletes issues by provided IDs | Header | municipalityId | None required |
+| DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None required |
 |\3. | Header | userId |
 |\3. | Query | id (supports multiple) |
 | PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
 |\3. | Path | issueId |
-| POST | /issues/{issueId}/close | Closes issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
+| POST | /issues/{issueId}/close | Close issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
 |\3. | Path | issueId |
-| POST | /brands | Creates brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
+| POST | /brands | Create brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
 | PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_12_edit_band.txt |
-| POST | /issues/{issueId}/attach/image | Attaches image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+| POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
 |\3. | Query | thumbnailHeight |
