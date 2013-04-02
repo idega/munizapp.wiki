@@ -28,7 +28,8 @@
 | POST | /issues/{issueId}/close | Close issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
 |\3. | Path | issueId |
 | POST | /brands | Create brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
-| PUT | /brands/{municipalityId} | Update specific brand information | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_12_edit_band.txt |
+| PUT | /brands/{municipalityId} | Update specific brand information | Header | Accept-Language |
+|\3. | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_12_edit_band.txt |
 | POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
 |\3. | Path | issueId |
 |\3. | Query | attachmentType |
