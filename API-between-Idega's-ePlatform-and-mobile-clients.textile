@@ -33,6 +33,7 @@
 |\3. | Header | userId |
 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | municipalityId | None required |
 |\3. | Header | userId |
+|\3. | Query | token |
 | GET | /brands | Get municipality brands | Header | Accept-Language | None required |
 |\3. | Query | latitude |
 |\3. | Query | longitude |
