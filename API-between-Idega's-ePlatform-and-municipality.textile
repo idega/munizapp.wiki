@@ -1,45 +1,45 @@
-|\3. *RESTful Web Service* |\2. *Parameters* | *JSON* |
-| HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Request |
-| POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
-|\3. | Header | userId |
-| PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId | None required |
-|\3. | Path | issueId |
-| POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
-|\3. | Path | issueId |
-| GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required |
-|\3. | Header | userId |
-|\3. | Path | issueId |
-| GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required |
-|\3. | Header | userId |
-|\3. | Query | filter (possible values: radius, popular, user) |
-|\3. | Query | latitude |
-|\3. | Query | longitude |
-|\3. | Query | radius |
+|\4. *RESTful Web Service* |\2. *Parameters* | *JSON* |
+| Nr. | HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Request |
+| 1 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
+|\4. | Header | userId |
+| 2 | PUT | /issues/{issueId}/confirm | Confirm issue data was received by Municipality | Header | municipalityId | None required |
+|\4. | Path | issueId |
+| 3 | POST | /issues/{issueId}/register | Issue was marked as valid by the Municipality | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
+|\4. | Path | issueId |
+| 4 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required |
+|\4. | Header | userId |
+|\4. | Path | issueId |
+| 5 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required |
+|\4. | Header | userId |
+|\4. | Query | filter (possible values: radius, popular, user) |
+|\4. | Query | latitude |
+|\4. | Query | longitude |
+|\4. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
-| DELETE | /issues/{issueId} | Delete single issue | Header | municipalityId | None required |
-|\3. | Header | userId |
-|\3. | Path | issueId |
-| DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None required |
-|\3. | Header | userId |
-|\3. | Query | id (supports multiple) |
-| PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
-|\3. | Path | issueId |
-| POST | /issues/{issueId}/close | Close issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
-|\3. | Path | issueId |
-| POST | /brands | Create brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
-| PUT | /brands/{municipalityId} | Update specific brand information | Header | Accept-Language | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_12_edit_band.txt |
-|\3. | Path | municipalityId |
-| POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
-|\3. | Path | issueId |
-|\3. | Query | attachmentType |
-| POST | /issues/{issueId}/attach/video | Attach video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
-|\3. | Header | userId |
-|\3. | Path | issueId |
-|\3. | Query | attachmentType |
-| POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
-|\3. | Header | userId |
-|\3. | Path | issueId |
-| POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
-|\3. | Header | userId |
-|\3. | Path | issueId |
+| 6 | DELETE | /issues/{issueId} | Delete single issue | Header | municipalityId | None required |
+|\4. | Header | userId |
+|\4. | Path | issueId |
+| 7 | DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None required |
+|\4. | Header | userId |
+|\4. | Query | id (supports multiple) |
+| 8 | PUT | /issues/{issueId} | Answer from municipality about the issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
+|\4. | Path | issueId |
+| 9 | POST | /issues/{issueId}/close | Close issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
+|\4. | Path | issueId |
+| 10 | POST | /brands | Create brand information | - | - | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_11_create_band.txt |
+| 11 | PUT | /brands/{municipalityId} | Update specific brand information | Header | Accept-Language | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_12_edit_band.txt |
+|\4. | Path | municipalityId |
+| 12 | POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+|\4. | Path | issueId |
+|\4. | Query | attachmentType |
+| 13 | POST | /issues/{issueId}/attach/video | Attach video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+|\4. | Header | userId |
+|\4. | Path | issueId |
+|\4. | Query | attachmentType |
+| 14 | POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
+|\4. | Header | userId |
+|\4. | Path | issueId |
+| 15 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
+|\4. | Header | userId |
+|\4. | Path | issueId |
