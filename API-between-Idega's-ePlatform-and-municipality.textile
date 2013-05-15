@@ -11,7 +11,7 @@
 |\4. | Path | issueId |
 | 5 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required |
 |\4. | Header | userId |
-|\4. | Query | filter (possible values: radius, popular, user) |
+|\4. | Query | filter (possible values: _*radius*_, _*popular*_, _*recent*_, _*user*_) |
 |\4. | Query | latitude |
 |\4. | Query | longitude |
 |\4. | Query | radius |
