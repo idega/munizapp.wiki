@@ -37,10 +37,10 @@
 |\4. | Header | userId |
 |\4. | Path | issueId |
 |\4. | Query | attachmentType |
-| 14 | POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
+| 14 | POST | /issues/{issueId}/vote | *NOT AVAILABLE FOR MUNICIPALITIES* Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
 |\4. | Header | userId |
 |\4. | Path | issueId |
-| 15 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
+| 15 | POST | /issues/{issueId}/comment | *NOT AVAILABLE FOR MUNICIPALITIES* Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
 |\4. | Header | userId |
 |\4. | Path | issueId |
 | 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment). Can be called unlimited amount of times | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_16_change_issue_properties.json |
