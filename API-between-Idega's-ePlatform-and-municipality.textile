@@ -4,7 +4,7 @@
 |\4. | Header | userId |
 | 2 | PUT | /issues/{issueId}/confirm | Municipality's backend must call this WS to let our system know issue's data was received. Otherwise ePlatform will continue sending issue's data to Municipality | Header | municipalityId | None required |
 |\4. | Path | issueId |
-| 3 | POST | /issues/{issueId}/register | Municipality accepts issue as valid or rejects as invalid. If issue is marked as invalid, then process flow ends. This WS can be submitted only once. If issue was accepted it's properties can be changed by calling WS nr. 17 | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
+| 3 | POST | /issues/{issueId}/register | Municipality accepts issue as valid or rejects as invalid. If issue is marked as invalid (<pre><code>spam:true</code></pre>), then process flow ends. This WS can be submitted only once. If issue was accepted it's properties can be changed by calling WS nr. 17 | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt |
 |\4. | Path | issueId |
 | 4 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required |
 |\4. | Header | userId |
