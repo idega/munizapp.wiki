@@ -43,5 +43,5 @@
 | 15 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
 |\4. | Header | userId |
 |\4. | Path | issueId |
-| 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_16_change_issue_properties.json |
+| 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment). Can be called unlimited amount of times | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_16_change_issue_properties.json |
 |\4. | Path | issueId |
