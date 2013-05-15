@@ -23,7 +23,7 @@
 | 7 | DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None required |
 |\4. | Header | userId |
 |\4. | Query | id (supports multiple) |
-| 8 | PUT | /issues/{issueId} | Update from Municipality about issue's status. Can be called unlimited amount of times. Note that if <pre><code>"status":"finished"</code></pre>, process flow ends | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
+| 8 | PUT | /issues/{issueId} | Update from Municipality about issue's status. Can be called unlimited amount of times. Note that if <pre><code>"status":"finished"</code></pre> or <pre><code>"status":"rejected"</code></pre>, process flow ends | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
 |\4. | Path | issueId |
 | 9 | POST | /issues/{issueId}/close | Finishes process flow: it means issue either was fixed (<pre><code>"status":"finished"</code></pre>) or Municipality refused to fix it (i.e. put on hold) (<pre><code>"status":"rejected"</code></pre>) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_14_close_issue.txt |
 |\4. | Path | issueId |
