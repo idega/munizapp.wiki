@@ -43,5 +43,5 @@
 | 15 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
 |\4. | Header | userId |
 |\4. | Path | issueId |
-| 16 | POST | /issues/{issueId}/properties | Change issue properties | Header | municipalityId | JSON |
+| 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment) | Header | municipalityId | JSON |
 |\4. | Path | issueId |
