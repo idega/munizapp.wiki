@@ -45,3 +45,4 @@
 |\4. | Path | issueId |
 | 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment). Can be called unlimited amount of times | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_16_change_issue_properties.json |
 |\4. | Path | issueId |
+| 17 | POST | /issues/{issueId}/attach/document | Attach document to the issue. Can be called unlimited amount of times | Header | municipalityId |
