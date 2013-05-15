@@ -47,5 +47,5 @@
 |\4. | Path | issueId |
 | 17 | POST | /issues/{issueId}/attach/document | Attach document to the issue. Can be called unlimited amount of times | Header | municipalityId | File's raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
 |\4. | Path | issueId |
-|\4. | Query | name - name of a file, i.e. "Document.pdf" |
-|\4. | Query | stage - "verify" (attaches document to the issue's verification stage) or "update" (attaches document to the stage when issue is being fixed)
+|\4. | Query | _name_ - name of a file, i.e. "Document.pdf" |
+|\4. | Query | _stage_ - "verify" (attaches document to the issue's verification stage) or "update" (attaches document to the stage when issue is being fixed) |
