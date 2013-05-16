@@ -17,10 +17,10 @@
 |\4. | Query | radius |
 |\3. | Query | offset |
 |\3. | Query | maxCount |
-| 6 | DELETE | /issues/{issueId} | Delete single issue | Header | municipalityId | None |
+| 6 | DELETE | /issues/{issueId} | Delete single issue | Header | municipalityId | None | Message: success or failure |
 |\4. | Header | userId |
 |\4. | Path | issueId |
-| 7 | DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None |
+| 7 | DELETE | /issues/?id=1&id=2&id=3... | Delete issues by provided IDs | Header | municipalityId | None | Message: success or failure |
 |\4. | Header | userId |
 |\4. | Query | id (supports multiple) |
 | 8 | PUT | /issues/{issueId} | Update from Municipality about issue's status. Can be called unlimited amount of times. Note that if <pre><code>"status":"finished"</code></pre> or <pre><code>"status":"rejected"</code></pre>, process flow ends | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_2_write_reply_on_issue.txt |
