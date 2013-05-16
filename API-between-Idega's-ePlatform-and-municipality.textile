@@ -6,7 +6,7 @@
 |\4. | Path | issueId |
 | 3 | POST | /issues/{issueId}/register | Municipality accepts issue as valid or rejects as invalid. If issue is marked as invalid (<pre><code>"spam":true</code></pre>), then process flow ends. This WS can be submitted only once. If issue was accepted it's properties can be changed by calling WS nr. 17 | Path | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_10_register_issue.txt | "Result":https://raw.github.com/idega/munizapp/master/resources/response/2_confirm_issue.json (issueId) |
 |\4. | Path | issueId |
-| 4 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None |
+| 4 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None | "Result":https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json |
 |\4. | Header | userId |
 |\4. | Path | issueId |
 | 5 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None |
