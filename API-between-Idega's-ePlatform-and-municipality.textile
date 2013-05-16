@@ -1,5 +1,5 @@
-|\4. *RESTful Web Service* |\2. *Parameters* | *JSON* |
-| Nr. | HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Request |
+|\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON* |
+| Nr. | HTTP method | URI (every URI starts with */municipality*) | Explanation | Type | Name | Request | Response |
 | 1 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
 |\4. | Header | userId |
 | 2 | PUT | /issues/{issueId}/confirm | Municipality's backend must call this WS to let our system know issue's data was received. Otherwise ePlatform will continue sending issue's data to Municipality | Header | municipalityId | None required |
