@@ -1,3 +1,3 @@
 | Nr. | HTTP method | URI (every URI starts with */municipality*) | Explanation | Parameters | JSON |
 |-----|-------------|-----------------------------------|-------------|------------|------|
-| 1 | POST | /issues | Create issue | Header `municipalityId` | `[Request]`(https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt) `[Response]`(https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json) |
+| 1 | POST | /issues | Create issue | Header `municipalityId` | `[Request](https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt)` `[Response](https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json)` |
