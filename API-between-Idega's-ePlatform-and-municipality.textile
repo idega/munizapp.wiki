@@ -1,4 +1,4 @@
-|\4. *RESTful Web Service* |\2. *Parameters* |\2. *JSON* |
+|\4. _.RESTful Web Service |\2. *Parameters* |\2. *JSON* |
 | Nr. | HTTP method | URI (starts with */municipality*) | Explanation | Type | Name | Request | Response |
 | 1 | POST | /issues | Create issue | Header | municipalityId | "Create":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt | "Result":https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json |
 |\4. | Header | userId | | |
