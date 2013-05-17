@@ -39,6 +39,6 @@
 |\3. | Query | longitude |
 | GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required |
 |\3. | Path | municipalityId |
-| GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required |
+| GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required | "Response":https://raw.github.com/idega/munizapp/master/resources/response/get_messages.json |
 |\3. | Header | userId |
 |\3. | Path | issueId |
