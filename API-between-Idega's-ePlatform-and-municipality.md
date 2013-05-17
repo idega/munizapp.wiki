@@ -1,3 +1,4 @@
 | Nr. | HTTP method | URI (every URI starts with */municipality*) | Explanation | Parameters | JSON |
 |-----|-------------|-----------------------------------|-------------|------------|------|
 | 1 | POST | /issues | Create issue | Header `municipalityId` | [Request](https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt) [Response](https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json) |
+| 2 | PUT | /issues/{issueId}/confirm | Municipality's backend must call this WS to let our system know issue's data was received. Otherwise ePlatform will continue sending issue's data to Municipality | Header `municipalityId` <br /> Path `issueId` | None [Response](https://raw.github.com/idega/munizapp/master/resources/response/2_confirm_issue.json) (issueId) |
