@@ -1,4 +1,4 @@
-|\4. _.RESTful Web Service |\2. *Parameters* |\2. *JSON* |
+|\4. *RESTful Web Service |\2. *Parameters* |\2. *JSON* |
 | Nr. | HTTP method | URI (starts with */municipality*) | Explanation | Type | Name | Request | Response |
 | 1 | POST | /issues | Create issue | Header | municipalityId | "Create":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt | "Result":https://raw.github.com/idega/munizapp/master/resources/response/1_create_issue.json |
 |\4. | Header | userId | | |
@@ -45,3 +45,7 @@
 |\4. | Path | issueId | | |
 | 16 | POST | /issues/{issueId}/properties | Change issue's properties (private, spam, comment). Can be called unlimited amount of times | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/mun_16_change_issue_properties.json |
 |\4. | Path | issueId | | |
+| 17 | POST | /issues/{issueId}/attach/document | Attach document to the issue. Can be called unlimited amount of times | Header | municipalityId | File's raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
+|\4. | Path | issueId | | |
+|\4. | Query | _*name*_ - name of a file, i.e. "Document.pdf" | | |
+|\4. | Query | _*stage*_: allowed values: "*verify*" (attaches document to the issue's verification stage) or "*update*" (attaches document to the stage when issue is being fixed) | | |
