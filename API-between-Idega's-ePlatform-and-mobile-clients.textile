@@ -1,5 +1,5 @@
-|\3. *RESTful Web Services* |\2. *Parameters* | *JSON examples* |
-| HTTP method | URI | Explanation | Type | Name | Request |
+|\3. *RESTful Web Services* |\2. *Parameters* |\2. *JSON examples* |
+| HTTP method | URI | Explanation | Type | Name | Request | Response |
 | POST | /mobile/notification | Send push notification | | | "JSON":https://raw.github.com/idega/munizapp/BRANCH_PLATFORM_5/resources/push_notification.json |
 | | The rest of URIs start with */mobile/munizapp*) | | | | |
 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt |
