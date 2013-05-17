@@ -1,5 +1,3 @@
-| RESTful Web Service | Parameters | JSON |
-|---------------------------------------------------------------------|-------------|--------------------|
-| Nr. | HTTP method | URI (starts with */municipality*) | Explanation | Type | Name | Request | Response |
-|-----|-------------|-----------------------------------|-------------|------|------|---------|----------|
+| Nr. | HTTP method | URI (starts with */municipality*) | Explanation | Parameters | Request | Response |
+|-----|-------------|-----------------------------------|-------------|------|-----|---------|----------|
 | 1 | POST | /issues | Create issue | Header | municipalityId | R | R |
