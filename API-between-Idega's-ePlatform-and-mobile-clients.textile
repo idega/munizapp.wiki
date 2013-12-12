@@ -30,7 +30,7 @@
 |\3. | Header | userId |
 |\3. | Path | issueId |
 | 9 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | <pre><code>userId</code></pre>| "JSON":https://raw.github.com/idega/munizapp/master/resources/10_subscribe_to_push_notifications.txt |
-| 10 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | <pre>code>userId</code></pre> | None required |
+| 10 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | <pre><code>userId</code></pre> | None required |
 |\3. | Query | token |
 | 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required |
 |\3. | Query | latitude |
