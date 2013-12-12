@@ -7,34 +7,34 @@
 | 3 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required | |
 |\4. | Header | userId | | |
 |\4. | Path | issueId | | |
-| 4 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required |
-|\4. | Header | userId |
-|\4. | Query | filter (possible values: radius, popular, user) |
-|\4. | Query | latitude |
-|\4. | Query | longitude |
-|\4. | Query | radius |
-|\4. | Query | offset |
-|\4. | Query | maxCount |
-| 5 | POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
-|\4. | Header | userId |
-|\4. | Path | issueId |
-|\4. | Query | attachmentType |
-| 6 | POST | /issues/{issueId}/attach/video | Attach video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type |
-|\4. | Header | userId |
-|\4. | Path | issueId |
-|\4. | Query | attachmentType |
-| 7 | POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt |
-|\4. | Header | userId |
-|\4. | Path | issueId |
-| 8 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt |
-|\4. | Header | userId |
-|\4. | Path | issueId |
-| 9 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | <pre><code>userId</code></pre>| "JSON":https://raw.github.com/idega/munizapp/master/resources/10_subscribe_to_push_notifications.txt |
-| 10 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | <pre><code>userId</code></pre> | None required |
-|\4. | Query | <pre><code>token</code></pre> |
-| 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required |
-|\4. | Query | latitude |
-|\4. | Query | longitude |
+| 4 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required | |
+|\4. | Header | userId | | |
+|\4. | Query | filter (possible values: radius, popular, user) | | |
+|\4. | Query | latitude | | |
+|\4. | Query | longitude | | |
+|\4. | Query | radius | | |
+|\4. | Query | offset | | |
+|\4. | Query | maxCount | | |
+| 5 | POST | /issues/{issueId}/attach/image | Attach image to the issue | Header | municipalityId | Image raw data (bytes) must be sent as multi part data with “application/octet-stream” content type | |
+|\4. | Header | userId | | |
+|\4. | Path | issueId | | |
+|\4. | Query | attachmentType | | |
+| 6 | POST | /issues/{issueId}/attach/video | Attach video to the issue | Header | municipalityId | Video raw data (bytes) must be sent as multi part data with “application/octet-stream” content type | |
+|\4. | Header | userId | | |
+|\4. | Path | issueId | | |
+|\4. | Query | attachmentType | | |
+| 7 | POST | /issues/{issueId}/vote | Vote on issue or take it back (vote) | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/8_vote_on_issue.txt | |
+|\4. | Header | userId | | |
+|\4. | Path | issueId | | |
+| 8 | POST | /issues/{issueId}/comment | Comment on issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/9_comment_on_issue.txt | |
+|\4. | Header | userId | | |
+|\4. | Path | issueId | | |
+| 9 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | <pre><code>userId</code></pre>| "JSON":https://raw.github.com/idega/munizapp/master/resources/10_subscribe_to_push_notifications.txt | |
+| 10 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | <pre><code>userId</code></pre> | None required | |
+|\4. | Query | <pre><code>token</code></pre> | | |
+| 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required | |
+|\4. | Query | latitude | | |
+|\4. | Query | longitude | | |
 | 12 | GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required | "Response":https://raw.github.com/idega/munizapp/master/resources/response/11_create_brand.json |
 |\4. | Path | municipalityId |
 | 13 | GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required | "Response":https://raw.github.com/idega/munizapp/master/resources/response/get_messages.json |
