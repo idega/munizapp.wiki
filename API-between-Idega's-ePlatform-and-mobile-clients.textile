@@ -35,8 +35,8 @@
 | 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required | |
 |\4. | Query | latitude | | |
 |\4. | Query | longitude | | |
-| 12 | GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required | "Response":https://raw.github.com/idega/munizapp/master/resources/response/11_create_brand.json |
-|\4. | Path | municipalityId |
-| 13 | GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required | "Response":https://raw.github.com/idega/munizapp/master/resources/response/get_messages.json |
-|\4. | Header | userId |
-|\4. | Path | issueId |
+| 12 | GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required | "JSON":https://raw.github.com/idega/munizapp/master/resources/response/11_create_brand.json |
+|\4. | Path | municipalityId | |
+| 13 | GET | /issues/{issueId}/messages | Get messages for issue | Header | municipalityId | None required | "JSON":https://raw.github.com/idega/munizapp/master/resources/response/get_messages.json |
+|\4. | Header | userId | | |
+|\4. | Path | issueId | | |
