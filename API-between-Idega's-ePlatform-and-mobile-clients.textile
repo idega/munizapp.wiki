@@ -32,7 +32,7 @@
 | 9 | POST | /issues/subscribe | Subscribe to the notifications about changes on the reported issue(s) in any municipality | Header | <pre><code>userId</code></pre>| "JSON":https://raw.github.com/idega/munizapp/master/resources/10_subscribe_to_push_notifications.txt | |
 | 10 | GET | /issues/subscribe | Verify if user is subcribed for the notifications | Header | <pre><code>userId</code></pre> | None required | |
 |\4. | Query | <pre><code>token</code></pre> | | |
-| 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required | |
+| 11 | GET | /brands | Get municipality brands | Header | Accept-Language | None required | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/get_brands.json |
 |\4. | Query | latitude | | |
 |\4. | Query | longitude | | |
 | 12 | GET | /brands/{municipalityId} | Get a specific brand information | Header | Accept-Language | None required | "JSON":https://raw.github.com/idega/munizapp/master/resources/response/11_create_brand.json |
