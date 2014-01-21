@@ -2,12 +2,12 @@
 | Nr. | HTTP method | URI | Explanation | Type | Name | Request | Response |
 | 1 | POST | /mobile/notification | Send push notification | | | "JSON":https://raw.github.com/idega/munizapp/BRANCH_PLATFORM_5/resources/push_notification.json | |
 | | The rest of URIs start with */mobile/munizapp*) | | | | | | |
-| 2 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt | |
+| 2 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/1_create_issue.json |
 |\4. | Header | userId | | |
 | 3 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required | |
 |\4. | Header | userId | | |
 |\4. | Path | issueId | | |
-| 4 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required | |
+| 4 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/5_get_issues.json |
 |\4. | Header | userId | | |
 |\4. | Query | filter (possible values: radius, popular, user) | | |
 |\4. | Query | latitude | | |
