@@ -4,7 +4,7 @@
 | | The rest of URIs start with */mobile/munizapp*) | | | | | | |
 | 2 | POST | /issues | Create issue | Header | municipalityId | "JSON":https://raw.github.com/idega/munizapp/master/resources/1_create_issue.txt | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/1_create_issue.json |
 |\4. | Header | userId | | |
-| 3 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required | |
+| 3 | GET | /issues/{issueId} | Get single issue | Header | municipalityId | None required | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/4_get_issue.json |
 |\4. | Header | userId | | |
 |\4. | Path | issueId | | |
 | 4 | GET | /issues?filterParams... | Get issues by filter | Header | municipalityId | None required | "JSON":https://raw2.github.com/idega/munizapp/master/resources/response/5_get_issues.json |
